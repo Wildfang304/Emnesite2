@@ -1,0 +1,22 @@
+.wrapper-main {
+  width: 1000px;
+  padding: 100px 0;
+  margin: 0 auto;
+  border: 4px solid grey;
+}
+
+img {
+  max-width: 100%;
+}
+
+.wrapper-main {
+  width: 1000px;
+  padding: 100px 0;
+  margin: 0 auto;
+  border: 4px solid grey;
+}
+
+@font-face {
+  font-family: "newfont";
+  src: url(.../fonts/newfont.woff2);
+}
